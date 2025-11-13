@@ -3,7 +3,8 @@
 import { useMemo, useRef, useState } from "react";
 import { toPng } from "html-to-image";
 import { FaFacebookF } from "react-icons/fa6";
-import { FaInstagram, FaLinkedinIn, FaYoutube } from "react-icons/fa";
+import { FaInstagram, FaLinkedinIn, FaPhoneSquareAlt, FaYoutube } from "react-icons/fa";
+import { MdEmail } from "react-icons/md";
 import { IoLogoWhatsapp } from "react-icons/io";
 import { IconType } from "react-icons";
 
@@ -13,6 +14,8 @@ const ICONS: { id: string; label: string; Icon: IconType }[] = [
   { id: "linkedin", label: "LinkedIn", Icon: FaLinkedinIn },
   { id: "youtube", label: "YouTube", Icon: FaYoutube },
   { id: "whatsapp", label: "WhatsApp", Icon: IoLogoWhatsapp },
+  { id: "email", label: "Email", Icon: MdEmail },
+  { id: "phone", label: "Phone", Icon: FaPhoneSquareAlt },
 ];
 
 const DEFAULT_BG = "#3B70BD";
